@@ -1,11 +1,31 @@
-Most of the projects are closed access and not listed.
-## Main projects
+# Zapzatron (Alexander Klochay)
 
-### [Zapzatron Bot](https://t.me/Zapzatron_Bot)
-#### Documentation
-1. Go to the [Zapzatron bot](https://t.me/Zapzatron_Bot)
-2. Call ```/start```
-----------------------------------------
+Разрабатываю настольные приложения на Python, бэкенд-API и утилиты для автоматизации.
+Работаю над проектами от проектирования и тестирования до развёртывания и сопровождения.
 
-Contact me through the [main group](https://t.me/ZapzatronClub)  
-You can write without being accepted into the group in [old group](https://t.me/Zapzatron_Bot_Channel)  
+## Избранные проекты
+
+Исходный код этих проектов не опубликован.  
+
+- **Автономное приложение для работы с данными** (2025 - 2026) — настольное приложение с зашифрованным хранилищем и обменом данными между компьютерами без сети. Перед импортом можно просмотреть изменения и выбрать, какие применить.
+- **Автономная расшифровка аудио** (2025 - 2026) — одиночная и пакетная обработка на базе faster-whisper. Если диаризация недоступна или завершается ошибкой, распознавание всё равно продолжается.
+- **Backup_Maker** (с 2023) — Python-утилита для ежедневного резервного копирования выбранных папок. Переход с автоматических полных ZIP-копий на restic сократил время ежедневного бэкапа на личном ПК примерно с часа до 10 минут.
+- **Build_Maker** (с 2026) — утилита для сборки Python-приложений: создаёт исполняемый файл и установщик.
+- **Video_Downloader** (с 2026) — консольная утилита для архивирования личных видео и плейлистов с YouTube, VK Видео, Rutube и других сайтов, поддерживаемых [yt-dlp](https://github.com/yt-dlp/yt-dlp).
+- **Прокси к AI-моделям** (2022 - 2025) — единый доступ к языковым моделям и распознаванию речи через REST API, Telegram и веб-интерфейс. При сбоях запросы переключаются на резервных провайдеров.
+- **HR-бот по базе знаний** (2023 - 2025) — бот для ответов на вопросы сотрудников: находит подходящие фрагменты корпоративных документов и передаёт их языковой модели для формирования ответа.
+
+## Публичный код
+
+- [audio_markup](https://github.com/Zapzatron/audio_markup) (2026) — инструмент для разметки аудио.
+- [Robocopy_GUI](https://github.com/Zapzatron/Robocopy_GUI) (с 2026) — графический интерфейс для Windows Robocopy.
+
+## Основной стек
+
+- **Desktop и backend:** Python, PySide6 / Qt, FastAPI, asyncio
+- **Данные:** SQLAlchemy, PostgreSQL, SQLite / SQLCipher
+- **Распознавание речи и LLM:** faster-whisper, PyTorch, Transformers, RAG
+- **Тестирование и развёртывание:** pytest, Docker Compose, Linux, Windows, Nuitka, Inno Setup
+
+## Контакты
+Email: [klochay.a.work@gmail.com](mailto:klochay.a.work@gmail.com)
